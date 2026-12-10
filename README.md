@@ -11,13 +11,13 @@
 
 <div align="center">
 
-[![RISVIKA MOHANARAJ: Developer, Designer, Creator. Turn ideas into reality.](assets/hero.svg)](https://YOUR_PORTFOLIO_URL)
+[![RISVIKA MOHANARAJ: Developer, Designer, Creator. Turn ideas into reality.](assets/hero.svg)](https://risvika-portfolio.vercel.app/)
 
 ![Skills ticker: full-stack web development, Java, MySQL, PostgreSQL, React, Next.js, Vercel, AI-assisted product building](assets/ticker.svg)
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_site-1F5CFF?style=for-the-badge&labelColor=07122B&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_site-1F5CFF?style=for-the-badge&labelColor=07122B&logo=vercel&logoColor=white)](https://risvika-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1F5CFF?style=for-the-badge&labelColor=07122B&logo=linkedin&logoColor=white)](https://linkedin.com/in/risvika-mohanaraj/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-1F5CFF?style=for-the-badge&labelColor=07122B&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-1F5CFF?style=for-the-badge&labelColor=07122B&logo=instagram&logoColor=white)](https://instagram.com/its_rish_06)
@@ -30,13 +30,13 @@
 
 ![01 About: Hello, I'm Risvika.](assets/title-about.svg)
 
-[![About: Computer Science graduate, full-stack developer and AI product builder. 4 projects, 16 tools, 5 qualifications. Based in Sri Lanka, .](assets/about.svg)](https://YOUR_PORTFOLIO_URL/about)
+[![About: Computer Science graduate, full-stack developer and AI product builder. 4 projects, 16 tools, 5 qualifications. Based in Sri Lanka, .](assets/about.svg)](https://risvika-portfolio.vercel.app/about)
 
 <br />
 
 ![02 Education: Where I keep learning.](assets/title-education.svg)
 
-[![Education timeline: BSc Computer Science with AI (future goal); HND in Computer Science, UPBRIGHT, 2026; Diploma in MS Office, BBIIT, 2026; Diploma in English, Royal Academy, 2026; Advanced Level, Hindu Ladies College Colombo, 2025; Ordinary Level, AQSHA College Eheliyagoda, 2022.](assets/education.svg)](https://YOUR_PORTFOLIO_URL/education)
+[![Education timeline: BSc Computer Science with AI (future goal); HND in Computer Science, UPBRIGHT, 2026; Diploma in MS Office, BBIIT, 2026; Diploma in English, Royal Academy, 2026; Advanced Level, Hindu Ladies College Colombo, 2025; Ordinary Level, AQSHA College Eheliyagoda, 2022.](assets/education.svg)](https://risvika-portfolio.vercel.app/education)
 
 <br />
 
@@ -73,13 +73,13 @@
 
 ![04 Toolkit: What I build with.](assets/title-toolkit.svg)
 
-[![Toolkit. Programming: C, Java, JavaScript. Web: HTML, CSS, React, Next.js. Databases: MySQL, PostgreSQL. Dev tools: Git, GitHub, Visual Studio Code, Vercel. Design and office: Figma, draw.io, Microsoft Office. Superpower: AI-assisted product building.](assets/toolkit.svg)](https://YOUR_PORTFOLIO_URL/skills)
+[![Toolkit. Programming: C, Java, JavaScript. Web: HTML, CSS, React, Next.js. Databases: MySQL, PostgreSQL. Dev tools: Git, GitHub, Visual Studio Code, Vercel. Design and office: Figma, draw.io, Microsoft Office. Superpower: AI-assisted product building.](assets/toolkit.svg)](https://risvika-portfolio.vercel.app/skills)
 
 <br />
 
 ![05 Activity: Building, every day.](assets/title-activity.svg)
 
-[![Currently building full-stack web apps, learning Next.js and AI, shipping the portfolio on Vercel.](assets/activity.svg)](https://YOUR_PORTFOLIO_URL)
+[![Currently building full-stack web apps, learning Next.js and AI, shipping the portfolio on Vercel.](assets/activity.svg)](https://risvika-portfolio.vercel.app/)
 
 <br />
 
@@ -91,11 +91,11 @@
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-1F5CFF?style=for-the-badge&labelColor=07122B&logo=whatsapp&logoColor=white)](https://wa.me/+94769922163)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1F5CFF?style=for-the-badge&labelColor=07122B&logo=linkedin&logoColor=white)](https://linkedin.com/in/risvika-mohanaraj/)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-1F5CFF?style=for-the-badge&labelColor=07122B&logo=instagram&logoColor=white)](https://instagram.com/its_rish_06)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_site-1F5CFF?style=for-the-badge&labelColor=07122B&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_site-1F5CFF?style=for-the-badge&labelColor=07122B&logo=vercel&logoColor=white)](https://risvika-portfolio.vercel.app/)
 
 <br />
 
-[![Risvika Mohanaraj: turn ideas into reality.](assets/footer.svg)](https://YOUR_PORTFOLIO_URL)
+[![Risvika Mohanaraj: turn ideas into reality.](assets/footer.svg)](https://risvika-portfolio.vercel.app/)
 
 </div>
 
